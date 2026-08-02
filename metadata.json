@@ -1,0 +1,8 @@
+{
+  "name": "IFYKYK Apparel Store",
+  "description": "An ultra-premium streetwear store featuring minimalist design, interactive shopping cart, checkout system, and a VIP community contact list.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
